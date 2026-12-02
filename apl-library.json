@@ -1,0 +1,18 @@
+{
+  "name": "pytest_benchmark",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_benchmark للغة APL",
+  "description": "قياس الأداء داخل pytest. كلمات عربية للغة APL تلف حزمة pytest_benchmark.",
+  "entry": "pytest_benchmark_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-benchmark"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_benchmark"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_benchmark"
+}
